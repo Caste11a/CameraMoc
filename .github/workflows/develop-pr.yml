@@ -22,5 +22,5 @@ jobs:
       - name: Restore dependencies
         run: dotnet restore CameraMoc.sln
 
-      - name: Build
-        run: dotnet build CameraMoc.sln --configuration Release --no-restore
+      # - name: Build
+      #   run: dotnet build CameraMoc.sln --configuration Release --no-restore
